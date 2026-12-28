@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
-  "apk": "FilmCamera-1.6.apk",
-  "sha256": "726fd6a3a965dbb168f13f9b787ca7f561fca30882bd0c68f26b2c461f5e61aa",
-  "notes": "Обновления по интернету: приложение само находит новую версию и предлагает её установить."
+  "versionCode": 8,
+  "versionName": "1.7",
+  "apk": "FilmCamera-1.7.apk",
+  "sha256": "bd970f7162053721e865ad0a392634b836cbde7e7956a039646477840178818b",
+  "notes": "Новые плёнки: Ektar 100, Kodachrome 64, Velvia 50, Pro 400H, Polaroid 600, LomoChrome Purple, Tri-X 400, Delta 3200. Новые эффекты: прожог, красный ореол, дымка, пластиковая линза, пыль и царапины, рамка негатива, белая рамка."
 }
